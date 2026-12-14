@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nailara-beauty.vercel.app/sitemap.xml
+Sitemap: https://yaocfoic.github.io/nailara-beauty/sitemap.xml

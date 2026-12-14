@@ -15,7 +15,7 @@ export const site = {
   phoneTel: "+13058703933",
   instagramHandle: "@nailara_beauty",
   instagramUrl: "https://www.instagram.com/nailara_beauty/",
-  domain: "https://nailara-beauty.vercel.app",
+  domain: "https://yaocfoic.github.io/nailara-beauty",
   email: "", // Add a public email once available.
   nav: [
     { label: "The Artist", href: "#about" },

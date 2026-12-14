@@ -132,7 +132,7 @@ const ogSvg = `
   <g font-family="Arial, Helvetica, sans-serif" fill="#3B332C">
     <text x="72" y="506" font-size="17" letter-spacing="5">HAIR + MAKEUP</text>
     <text x="72" y="540" font-size="15" letter-spacing="3" fill="#7C6E61">PEMBROKE PINES, FLORIDA</text>
-    <text x="72" y="588" font-size="13" letter-spacing="2" fill="#7C6E61">NAILARA-BEAUTY.VERCEL.APP</text>
+    <text x="72" y="588" font-size="12" letter-spacing="1.6" fill="#7C6E61">YAOCFOIC.GITHUB.IO/NAILARA-BEAUTY</text>
   </g>
 </svg>`;
 

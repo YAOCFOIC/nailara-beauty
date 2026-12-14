@@ -130,7 +130,7 @@ No se recomienda hotlinking a Instagram: las URLs caducan y añaden dependencia 
 
 ### SEO y dominio
 
-Antes de publicar, reemplaza el dominio de ejemplo `https://nailara-beauty.vercel.app` por el definitivo en:
+El dominio configurado es **`https://yaocfoic.github.io/nailara-beauty/`**. Si cambias de dominio, actualízalo en:
 
 - `index.html` → canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD.
 - `public/robots.txt` → línea `Sitemap:`.
@@ -186,24 +186,25 @@ El proyecto está preparado para dos destinos sin costo:
    - Output directory: `dist`
    - Variables de entorno: ninguna
 4. Cada push a `main` publica una nueva versión.
-5. Actualiza el dominio de ejemplo en los archivos SEO con la URL que te asigne Vercel (o tu dominio propio).
+5. Si migras a Vercel, actualiza los archivos SEO con la URL que te asigne Vercel (o tu dominio propio).
 
 > En Vercel el sitio se sirve desde la raíz (`/`). `vite.config.ts` ya lo contempla.
 
-### Alternativa: GitHub Pages
+### GitHub Pages (publicado)
+
+**URL pública:** `https://yaocfoic.github.io/nailara-beauty/`
 
 El workflow `.github/workflows/deploy.yml` compila y publica automáticamente en cada push a `main`.
 
-1. Sube el proyecto a un repositorio **público** llamado `nailara-beauty`.
+1. Repositorio **público** llamado `nailara-beauty`.
 2. En GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. Haz push a `main` o ejecuta el workflow manualmente desde **Actions**.
-4. La web quedará en `https://TU-USUARIO.github.io/nailara-beauty/`.
 
 Importante:
 
 - `vite.config.ts` usa `base: "/nailara-beauty/"` cuando detecta GitHub Actions. Si el repositorio tiene otro nombre, actualiza esa ruta.
 - La carpeta `public/.nojekyll` ya está incluida.
-- Actualiza canonical, OG, sitemap y robots con la URL de GitHub Pages.
+- Mantén canonical, OG, sitemap y robots sincronizados con la URL de GitHub Pages.
 
 ### Dominio propio
 
@@ -216,7 +217,7 @@ Importante:
 
 ## Checklist antes de publicar
 
-- [ ] Reemplazar el dominio de ejemplo en `index.html`, `robots.txt`, `sitemap.xml`, `site.ts` y la OG image.
+- [ ] Verificar que el dominio publicado esté sincronizado en `index.html`, `robots.txt`, `sitemap.xml`, `site.ts` y la OG image.
 - [ ] Verificar WhatsApp `+1 305 870 3933` e Instagram `@nailara_beauty`.
 - [ ] Confirmar la ubicación: base en **Pembroke Pines, FL**, servicio on-location en Miami y alrededores.
 - [ ] Confirmar que las fotos y captions son trabajo real y cuentan con permiso.
